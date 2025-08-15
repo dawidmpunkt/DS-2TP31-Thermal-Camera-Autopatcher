@@ -1,0 +1,2 @@
+../Core/Src/debug.c:12:6:Debug_Init	16	static
+../Core/Src/debug.c:16:6:dbg_printf	144	static

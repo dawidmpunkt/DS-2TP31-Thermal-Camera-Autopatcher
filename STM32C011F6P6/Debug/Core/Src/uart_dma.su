@@ -1,0 +1,5 @@
+../Core/Src/uart_dma.c:20:6:UART_DMA_Flush	16	static
+../Core/Src/uart_dma.c:28:6:UART_DMA_Init	16	static
+../Core/Src/uart_dma.c:36:10:UART_DMA_Available	16	static
+../Core/Src/uart_dma.c:44:9:UART_DMA_ReadByte	16	static
+../Core/Src/uart_dma.c:51:5:UART_DMA_WaitFor	176	static

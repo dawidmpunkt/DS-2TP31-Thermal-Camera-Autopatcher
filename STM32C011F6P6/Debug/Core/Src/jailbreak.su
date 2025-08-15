@@ -1,0 +1,3 @@
+../Core/Src/jailbreak.c:25:13:send_cmd	16	static
+../Core/Src/jailbreak.c:31:12:send_payload	48	static
+../Core/Src/jailbreak.c:53:6:Jailbreak_Run	16	static
