@@ -21,8 +21,8 @@ See images for wiring. The project file was created with STM32Cube IDE for a STM
 ## 📌 Pinout Mapping
 | STM32 Pin | Camera Connection  | Function             |
 | --------- | ------------------ | -------------------- |
-| PA2       | JD3 RX             | UART TX to camera    |
-| PA3       | JD3 TX             | UART RX from camera  |
+| PB6       | JD3 RX             | UART TX to camera    |
+| PB7       | JD3 TX             | UART RX from camera  |
 | PA0       | Trigger button pad | Detect startup press |
 | 3V3       | Camera 3.3V        | Power                |
 | GND       | Camera GND         | Ground               |
