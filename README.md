@@ -26,3 +26,6 @@ See images for wiring. The project file was created with STM32Cube IDE for a STM
 | PA0       | Trigger button pad | Detect startup press |
 | 3V3       | Camera 3.3V        | Power                |
 | GND       | Camera GND         | Ground               |
+
+## Installation:
+See pictures of the installed device under /images
